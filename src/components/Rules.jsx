@@ -5,15 +5,15 @@ const STEPS = [
   },
   {
     title: "Encadená",
-    text: "Cada palabra nueva empieza con la última letra de la anterior: casa → árbol → luna",
+    text: "Cada palabra nueva empieza con la última letra de la palabra anterior: casa → árbol → luna",
   },
   {
     title: "Sumá",
-    text: "Cada letra vale 1 punto. Las tildes no cambian la letra (á = a), pero la ñ sí",
+    text: "Cada letra vale 1 punto: casa (5), árbol (5) y luna (4).",
   },
   {
     title: "Corré",
-    text: "Tenés 15 segundos por palabra. Cada palabra válida reinicia el reloj; si llega a 0, termina la partida",
+    text: "Cada turno dura 15 segundos. Cada palabra válida reinicia el reloj; si llega a 0, termina la partida.",
   },
 ];
 
@@ -38,9 +38,9 @@ const Rules = ({ onStart }) => {
       </ol>
 
       <div className="alert alert-warning mb-0">
-        <strong>No valen:</strong> palabras inventadas, repetidas o que no respeten la letra
+        <strong>Valen:</strong> palabras de 2 o más letras.
         <br />
-        <strong>Valen:</strong> palabras de 2 o más letras
+        <strong>Aclaración:</strong> Las tildes no cambian la letra (á = a), pero si distingue entre n y ñ.
       </div>
       <p className="small mb-0">El reloj se pausa mientras esta guía está abierta</p>
       <div className="d-flex justify-content-end border-top pt-3">
