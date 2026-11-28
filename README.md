@@ -15,9 +15,7 @@ Juego web de palabras encadenadas hecho con React: cada palabra tiene que empeza
 
 ## Diseño
 
-Las pantallas están en Figma: [Palabras Encadenadas en Figma](https://www.figma.com/design/p5eKt8UhB0Lr6R1WMdR7c8/Palabras-Encadenadas?node-id=2-4&p=f&t=cYMfgy71JOopdTjt-0)
-
-La estética está inspirada en los juegos de plataformas de 8 bits (cielo, nubes, ladrillos y bloque "?"), dibujada con CSS propio.
+La estética está inspirada en los juegos de plataformas de 8 bits (cielo, nubes, ladrillos y bloque), dibujada con CSS propio.
 
 ## Requisitos
 
